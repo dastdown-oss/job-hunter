@@ -1,0 +1,23 @@
+# Secrets — ne JAMAIS commiter
+.env
+config_local.py
+
+# Données personnelles générées à l'usage
+seen_ids.json
+candidatures.json
+letters_cache.json
+rapports/*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# OS / éditeurs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

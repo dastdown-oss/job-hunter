@@ -1,0 +1,20 @@
+Nom : Prénom NOM
+Ville : Ta ville
+Email : ton.adresse@gmail.com
+Portfolio : (optionnel — laisse vide si non pertinent)
+
+Formation :
+- Ton diplôme le plus pertinent — École, année
+- Autre formation — École, année
+
+Compétences :
+- Domaine 1 : outils, logiciels, savoir-faire
+- Domaine 2 : ...
+- Domaine 3 : ...
+
+Expériences clés :
+- Poste — Entreprise, période, une ligne sur les missions
+- Poste — Entreprise, période, une ligne sur les missions
+- Poste — Entreprise, période, une ligne sur les missions
+
+Cibles professionnelles : Métier A · Métier B · Métier C
